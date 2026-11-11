@@ -1,0 +1,10 @@
+Package: com.hoshino.player
+Name: Hoshino
+Version: 1.1.2
+Architecture: iphoneos-arm
+Description: Local MP3 player for iOS 6
+Maintainer: Hoshino
+Author: Hoshino
+Section: Multimedia
+Priority: optional
+
